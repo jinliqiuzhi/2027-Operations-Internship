@@ -1,8 +1,8 @@
 # 2027 运营客服实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运营客服方向的实习岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 74 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的实习岗位（含新媒体运营、电商运营、直播运营、客服等岗位），共 71 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_operations_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,7 +51,7 @@
 ## 目录
 
 - [运营](#运营)（42）
-- [客服](#客服)（32）
+- [客服](#客服)（29）
 
 ## 运营
 
@@ -133,9 +133,6 @@
 | 震坤行工业超市 | 客服实习生-西安(J16812) | 西安 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167930.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 太极图形 | Customer Support Intern | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169192.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
 | 好未来集团 | 用户运营实习生6-1123 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1163640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 贪玩 | 在线客服实习生 | — | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1169346.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 四川即联科技服务 | 客户顾问 27届实习生 | 南昌 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1162712.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
-| 民生人寿保险 | 消费者权益保护类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158814.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D) |
 
 ## 说明
 
