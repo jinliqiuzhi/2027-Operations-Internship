@@ -1,7 +1,119 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1222781,
+      "title": "日常实习-产品与用户运营实习生-国际事业群IBG【MJ021102】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/30a0edf0-a6bb-4382-93a6-0cf90d33b2cf",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "外卖运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届及以后在校生；\n在读本科或硕士，专业不限，每周实习5天，可连续实习 6 个月以上优先",
+      "major_requirement": "在读本科或硕士，专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "产品运营或增长策略能力",
+        "英语可作为工作语言",
+        "英文写文档、开会和邮件沟通",
+        "数据能力强"
+      ],
+      "posted_at": "2026-12-23T06:07:38",
+      "first_seen_at": "2026-12-23T20:40:23.450762",
+      "last_seen_at": "2026-12-23T20:42:38.831869"
+    },
+    {
+      "id": 1222671,
+      "title": "[RIMOWA乘风项目] 售后中心实习生",
+      "company": "路威酩轩",
+      "brand": "路威酩轩",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12Q7BY3CfjIe4DLTur2ZRmoQ.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://lvmh-china.tupu360.com/lvmh/apply?m=1&spid=1994219",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "客服/运营",
+      "subcategory": "客服",
+      "category_l3": "售后客服",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "团队协作能力",
+        "MS Word",
+        "Excel"
+      ],
+      "posted_at": "2026-12-22T19:30:57",
+      "first_seen_at": "2026-12-23T20:35:03.886293",
+      "last_seen_at": "2026-12-23T20:36:18.626565"
+    },
     {
       "id": 1219695,
       "title": "小红书运营实习生",
@@ -58,7 +170,7 @@
       ],
       "posted_at": "2026-12-21T23:26:36.187000",
       "first_seen_at": "2026-12-22T19:07:34.021500",
-      "last_seen_at": "2026-12-22T19:08:38.221527"
+      "last_seen_at": "2026-12-23T19:09:37.762091"
     },
     {
       "id": 1219827,
@@ -112,7 +224,7 @@
       ],
       "posted_at": "2026-12-21T18:18:18.624000",
       "first_seen_at": "2026-12-22T19:12:42.090862",
-      "last_seen_at": "2026-12-22T19:16:14.353774"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1220056,
@@ -163,7 +275,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:23:05.868046",
-      "last_seen_at": "2026-12-22T19:24:19.041143"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1219202,
@@ -217,62 +329,7 @@
       ],
       "posted_at": "2026-12-21T02:51:03",
       "first_seen_at": "2026-12-21T21:25:00.102830",
-      "last_seen_at": "2026-12-22T21:18:49.498990"
-    },
-    {
-      "id": 1218516,
-      "title": "个护家清品牌组销售实习生",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33847",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "商家运营",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "Excel等办公软件",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-12-21T01:37:54",
-      "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T21:12:34.839117"
     },
     {
       "id": 1217449,
@@ -326,61 +383,7 @@
       ],
       "posted_at": "2026-12-21T00:33:19.827000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
-    },
-    {
-      "id": 1218519,
-      "title": "品牌美妆行业运营实习生-【电商】",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33842",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "品类运营",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "EXCEL等办公软件"
-      ],
-      "posted_at": "2026-12-20T20:07:07",
-      "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1218520,
@@ -436,7 +439,7 @@
       ],
       "posted_at": "2026-12-20T20:05:50",
       "first_seen_at": "2026-12-21T20:35:14.272639",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1217460,
@@ -489,7 +492,7 @@
       ],
       "posted_at": "2026-12-20T19:56:32.245000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1217461,
@@ -536,7 +539,7 @@
       ],
       "posted_at": "2026-12-20T19:39:34.268000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1217463,
@@ -596,58 +599,7 @@
       ],
       "posted_at": "2026-12-20T19:15:24.553000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-22T19:12:42.090862"
-    },
-    {
-      "id": 1218653,
-      "title": "买手运营（标杆明星）实习生",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23460",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "直播运营",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel的透视及vookup技能"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T20:44:42.558386",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T19:16:46.497887"
     },
     {
       "id": 1217179,
@@ -705,7 +657,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-20T21:12:24.201819",
-      "last_seen_at": "2026-12-22T20:47:17.543814"
+      "last_seen_at": "2026-12-23T20:57:06.134629"
     },
     {
       "id": 1213052,
@@ -765,7 +717,7 @@
       ],
       "posted_at": "2026-12-17T06:55:21",
       "first_seen_at": "2026-12-17T19:01:24.784181",
-      "last_seen_at": "2026-12-22T19:01:36.853131"
+      "last_seen_at": "2026-12-23T19:01:32.404118"
     },
     {
       "id": 1214372,
@@ -826,7 +778,7 @@
       ],
       "posted_at": "2026-12-17T02:33:28",
       "first_seen_at": "2026-12-17T20:09:13.944757",
-      "last_seen_at": "2026-12-22T20:33:07.075305"
+      "last_seen_at": "2026-12-23T20:51:01.240895"
     },
     {
       "id": 1212831,
@@ -880,61 +832,7 @@
       ],
       "posted_at": "2026-12-16T10:53:52",
       "first_seen_at": "2026-12-16T21:20:22.656286",
-      "last_seen_at": "2026-12-22T21:32:03.608430"
-    },
-    {
-      "id": 1211787,
-      "title": "品牌服饰业务运营实习生-【电商】",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33794",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "品类运营",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据分析能力",
-        "Excel等办公软件"
-      ],
-      "posted_at": "2026-12-15T22:04:42",
-      "first_seen_at": "2026-12-16T19:55:14.987154",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T21:35:33.435625"
     },
     {
       "id": 1211497,
@@ -993,7 +891,7 @@
       ],
       "posted_at": "2026-12-15T19:42:31.416000",
       "first_seen_at": "2026-12-16T19:25:19.022702",
-      "last_seen_at": "2026-12-22T19:25:22.465936"
+      "last_seen_at": "2026-12-23T19:27:20.197049"
     },
     {
       "id": 1208572,
@@ -1047,57 +945,7 @@
       ],
       "posted_at": "2026-12-15T05:28:22",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-22T19:06:08.338509"
-    },
-    {
-      "id": 1208895,
-      "title": "电商运营实习生",
-      "company": "汤臣倍健",
-      "brand": "汤臣倍健",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2OYekB2Y0z2C1UOiZP2XPvIW.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/tcbj/172576#/job/6a377b1e-553f-4270-a95d-e9d93024c5e8",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "跨境电商运营",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "食品/农业"
-      ],
-      "majors": [
-        "国际经济与贸易",
-        "电子商务"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "电子商务、国际经济与贸易和外语（越南语、英语）专业的在校大学生优先；需要一定的英语文字交流能力；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语文字交流能力",
-        "Excel",
-        "VLOOKUP",
-        "数据透视表",
-        "数据分析能力"
-      ],
-      "posted_at": "2026-12-15T02:08:00",
-      "first_seen_at": "2026-12-15T19:18:50.074917",
-      "last_seen_at": "2026-12-22T19:21:50.267332"
+      "last_seen_at": "2026-12-23T19:04:55.472546"
     },
     {
       "id": 1210031,
@@ -1152,7 +1000,7 @@
       ],
       "posted_at": "2026-12-15T02:02:15",
       "first_seen_at": "2026-12-15T20:40:32.616060",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1210109,
@@ -1208,54 +1056,58 @@
       ],
       "posted_at": "2026-12-15T01:13:50",
       "first_seen_at": "2026-12-15T20:45:14.584640",
-      "last_seen_at": "2026-12-22T19:06:59.087338"
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
-      "id": 1207293,
-      "title": "客服实习生",
-      "company": "长隆集团",
-      "brand": "长隆集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jwfAs3HbyZJ9AJI3lHvfj.ico",
-      "company_tags": [],
-      "url": "https://chimelong.zhiye.com/intern/detail?jobAdId=fd8a9fc8-0825-4583-b237-f9f5399ffb3c",
+      "id": 1207261,
+      "title": "用户反馈运营实习生-【回森】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33765",
       "status": "open",
-      "cities": [],
-      "locations": [],
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
       "recruit_type": "intern",
       "category": "客服/运营",
       "subcategory": "客服",
-      "category_l3": "客服专员",
-      "education_min": "college",
+      "category_l3": "网络客服",
+      "education_min": null,
       "years_min": null,
       "years_max": null,
       "industries": [
-        "消费/零售"
+        "互联网/软件"
       ],
       "majors": [],
-      "graduation_requirement": "应届毕业生",
+      "graduation_requirement": null,
       "major_requirement": null,
       "major_status": "unknown",
       "overseas_students": null,
       "experience_level": "fresh",
-      "experience_requirement": "应届毕业生",
+      "experience_requirement": null,
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
       "salary_min": null,
       "salary_max": null,
-      "skills": [
-        "普通话",
-        "粤语",
-        "简单英语对话",
-        "公司产品、园区环境",
-        "客服知识",
-        "服务技能",
-        "办公软件使用"
-      ],
-      "posted_at": "2026-12-14T01:46:38",
-      "first_seen_at": "2026-12-14T20:09:37.425023",
-      "last_seen_at": "2026-12-22T20:33:24.411642"
+      "skills": [],
+      "posted_at": "2026-12-14T05:21:35",
+      "first_seen_at": "2026-12-14T20:07:13.714124",
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1208847,
@@ -1297,7 +1149,7 @@
       "skills": [],
       "posted_at": "2026-12-14T00:26:00.510000",
       "first_seen_at": "2026-12-15T19:13:16.925925",
-      "last_seen_at": "2026-12-22T20:34:22.608258"
+      "last_seen_at": "2026-12-23T20:20:51.914232"
     },
     {
       "id": 1205084,
@@ -1344,7 +1196,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-22T20:34:52.418775"
+      "last_seen_at": "2026-12-23T20:28:53.753179"
     },
     {
       "id": 1204688,
@@ -1396,7 +1248,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:10:30.625390",
-      "last_seen_at": "2026-12-22T20:11:02.990030"
+      "last_seen_at": "2026-12-23T19:48:39.788004"
     },
     {
       "id": 1202576,
@@ -1450,7 +1302,7 @@
       ],
       "posted_at": "2026-12-10T09:43:54",
       "first_seen_at": "2026-12-10T20:45:56.828445",
-      "last_seen_at": "2026-12-22T19:33:51.354115"
+      "last_seen_at": "2026-12-23T19:41:47.486194"
     },
     {
       "id": 1203255,
@@ -1500,7 +1352,7 @@
       ],
       "posted_at": "2026-12-10T09:40:44",
       "first_seen_at": "2026-12-11T05:27:59.882372",
-      "last_seen_at": "2026-12-22T22:16:44.793253"
+      "last_seen_at": "2026-12-23T22:16:48.160690"
     },
     {
       "id": 1202716,
@@ -1545,7 +1397,7 @@
       ],
       "posted_at": "2026-12-10T06:25:39",
       "first_seen_at": "2026-12-10T20:57:22.107373",
-      "last_seen_at": "2026-12-22T20:04:45.438588"
+      "last_seen_at": "2026-12-23T20:01:02.308307"
     },
     {
       "id": 1202975,
@@ -1605,7 +1457,7 @@
       ],
       "posted_at": "2026-12-10T03:55:03",
       "first_seen_at": "2026-12-10T21:12:57.547705",
-      "last_seen_at": "2026-12-22T20:27:18.934545"
+      "last_seen_at": "2026-12-23T20:51:02.061298"
     },
     {
       "id": 1201529,
@@ -1672,7 +1524,7 @@
       ],
       "posted_at": "2026-12-09T22:20:18.798000",
       "first_seen_at": "2026-12-10T19:01:33.891914",
-      "last_seen_at": "2026-12-22T19:02:00.158311"
+      "last_seen_at": "2026-12-23T19:01:51.690072"
     },
     {
       "id": 1200716,
@@ -1725,7 +1577,7 @@
       ],
       "posted_at": "2026-12-09T07:53:35",
       "first_seen_at": "2026-12-09T20:59:28.087048",
-      "last_seen_at": "2026-12-22T20:04:45.438588"
+      "last_seen_at": "2026-12-23T20:01:02.308307"
     },
     {
       "id": 1200368,
@@ -1778,7 +1630,66 @@
       ],
       "posted_at": "2026-12-09T07:53:35",
       "first_seen_at": "2026-12-09T20:37:49.503940",
-      "last_seen_at": "2026-12-22T20:39:16.560845"
+      "last_seen_at": "2026-12-23T20:31:17.242608"
+    },
+    {
+      "id": 1200044,
+      "title": "海外电商运营实习生（巴西市场）-【KSIB】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33707",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "跨境电商运营",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "在校学生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Shopee或Mercado Livre平台的实际店铺操作经验",
+        "商品上架、价格调整、促销活动、订单管理及卖家后台操作等基础运营流程",
+        "基础电商运营知识",
+        "曝光量、点击率、转化率、客单价、商品交易总额（GMV）、利润及库存等核心指标",
+        "Excel或Google Sheets",
+        "基础数据整理与分析",
+        "AI工具"
+      ],
+      "posted_at": "2026-12-09T04:15:50",
+      "first_seen_at": "2026-12-09T20:16:32.412077",
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1200327,
@@ -1833,7 +1744,7 @@
       ],
       "posted_at": "2026-12-08T22:54:30",
       "first_seen_at": "2026-12-09T20:34:32.718219",
-      "last_seen_at": "2026-12-22T21:04:24.408932"
+      "last_seen_at": "2026-12-23T20:49:05.492863"
     },
     {
       "id": 1198413,
@@ -1890,7 +1801,7 @@
       ],
       "posted_at": "2026-12-08T07:20:38",
       "first_seen_at": "2026-12-08T20:48:58.729080",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1200541,
@@ -1952,7 +1863,7 @@
       ],
       "posted_at": "2026-12-08T05:45:04",
       "first_seen_at": "2026-12-09T20:42:58.072340",
-      "last_seen_at": "2026-12-22T20:01:02.415710"
+      "last_seen_at": "2026-12-23T20:03:00.897290"
     },
     {
       "id": 1194711,
@@ -2006,7 +1917,7 @@
       ],
       "posted_at": "2026-12-07T09:58:56",
       "first_seen_at": "2026-12-07T19:29:00.511955",
-      "last_seen_at": "2026-12-22T22:08:56.398083"
+      "last_seen_at": "2026-12-23T22:10:23.898885"
     },
     {
       "id": 1198355,
@@ -2058,7 +1969,69 @@
       ],
       "posted_at": "2026-12-07T04:05:54",
       "first_seen_at": "2026-12-08T20:48:57.659993",
-      "last_seen_at": "2026-12-22T21:48:24.336660"
+      "last_seen_at": "2026-12-23T21:50:25.663934"
+    },
+    {
+      "id": 1196124,
+      "title": "行业运营实习生（美妆方向）-【电商】",
+      "company": "快手",
+      "brand": "快手",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33655",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "客服/运营",
+      "subcategory": "运营",
+      "category_l3": "数据/策略运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "应用统计学",
+        "计算机类",
+        "市场营销"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "统计学、数学、计算机、市场营销等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel（VLOOKUP、数据透视表等函数）",
+        "SQL基础语法",
+        "基础数据查询与分析",
+        "逻辑思维与数据敏感度"
+      ],
+      "posted_at": "2026-12-06T23:11:43",
+      "first_seen_at": "2026-12-07T21:09:58.591318",
+      "last_seen_at": "2026-12-23T19:51:03.336695"
     },
     {
       "id": 1196300,
@@ -2112,7 +2085,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T21:24:59.756283",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1195445,
@@ -2166,7 +2139,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:21:58.096502",
-      "last_seen_at": "2026-12-22T20:21:01.748749"
+      "last_seen_at": "2026-12-23T19:43:17.559933"
     },
     {
       "id": 1193053,
@@ -2227,7 +2200,7 @@
       ],
       "posted_at": "2026-12-04T10:49:02",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1193089,
@@ -2291,7 +2264,7 @@
       ],
       "posted_at": "2026-12-04T08:58:00",
       "first_seen_at": "2026-12-04T20:45:58.042711",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1190447,
@@ -2346,7 +2319,7 @@
       "skills": [],
       "posted_at": "2026-12-03T16:57:15",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-22T20:39:08.394436"
+      "last_seen_at": "2026-12-23T21:02:22.736918"
     },
     {
       "id": 1193233,
@@ -2400,7 +2373,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T21:04:17.346370",
-      "last_seen_at": "2026-12-22T19:23:05.868046"
+      "last_seen_at": "2026-12-23T20:42:41.704143"
     },
     {
       "id": 1185952,
@@ -2453,7 +2426,7 @@
       ],
       "posted_at": "2026-12-03T08:57:22",
       "first_seen_at": "2026-12-03T16:32:38.174846",
-      "last_seen_at": "2026-12-22T20:15:19.046093"
+      "last_seen_at": "2026-12-23T20:32:39.928560"
     },
     {
       "id": 1190848,
@@ -2509,7 +2482,7 @@
       ],
       "posted_at": "2026-12-03T04:00:27",
       "first_seen_at": "2026-12-03T19:04:13.208694",
-      "last_seen_at": "2026-12-22T21:48:24.336660"
+      "last_seen_at": "2026-12-23T21:50:25.663934"
     },
     {
       "id": 1190868,
@@ -2564,7 +2537,7 @@
       ],
       "posted_at": "2026-12-02T08:54:52",
       "first_seen_at": "2026-12-03T19:04:13.208694",
-      "last_seen_at": "2026-12-22T21:48:24.336660"
+      "last_seen_at": "2026-12-23T21:50:25.663934"
     },
     {
       "id": 1189706,
@@ -2675,7 +2648,7 @@
       ],
       "posted_at": "2026-12-02T02:49:24",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1189569,
@@ -2721,58 +2694,7 @@
       ],
       "posted_at": "2026-12-01T08:55:03",
       "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
-    },
-    {
-      "id": 1189574,
-      "title": "日常实习-产品与用户运营实习生-安全与政府事务条线【MJ020931】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/af43e0e0-a2ce-429e-bcfa-db5521bbf148",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "运营",
-      "category_l3": "运营助理/专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "大学本科及以上学历在读学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T07:45:40",
-      "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-22T20:44:22.476238"
+      "last_seen_at": "2026-12-23T20:40:23.450762"
     },
     {
       "id": 1189695,
@@ -2885,7 +2807,7 @@
       ],
       "posted_at": "2026-12-01T03:29:48",
       "first_seen_at": "2026-12-03T17:13:51.532655",
-      "last_seen_at": "2026-12-22T20:32:23.051508"
+      "last_seen_at": "2026-12-23T20:50:22.198090"
     },
     {
       "id": 1183560,
@@ -2947,7 +2869,7 @@
       ],
       "posted_at": "2026-11-30T18:19:13",
       "first_seen_at": "2026-11-30T22:31:14.470739",
-      "last_seen_at": "2026-12-22T20:28:42.936980"
+      "last_seen_at": "2026-12-23T20:46:43.619716"
     },
     {
       "id": 1183564,
@@ -2998,7 +2920,7 @@
       ],
       "posted_at": "2026-11-30T17:37:10",
       "first_seen_at": "2026-11-30T22:31:21.757903",
-      "last_seen_at": "2026-12-22T19:55:07.756395"
+      "last_seen_at": "2026-12-23T20:03:16.032434"
     },
     {
       "id": 1182985,
@@ -3052,7 +2974,7 @@
       ],
       "posted_at": "2026-11-30T13:10:08.619000",
       "first_seen_at": "2026-11-30T21:24:50.269880",
-      "last_seen_at": "2026-12-22T19:05:17.125118"
+      "last_seen_at": "2026-12-23T19:07:23.832177"
     },
     {
       "id": 1183294,
@@ -3096,7 +3018,7 @@
       ],
       "posted_at": "2026-11-30T09:27:02",
       "first_seen_at": "2026-11-30T21:51:05.104433",
-      "last_seen_at": "2026-12-22T19:08:19.855118"
+      "last_seen_at": "2026-12-23T19:08:04.688398"
     },
     {
       "id": 1176967,
@@ -3196,7 +3118,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1178232,
@@ -3246,7 +3168,7 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-22T20:32:37.006214"
+      "last_seen_at": "2026-12-23T20:25:38.983797"
     },
     {
       "id": 1178042,
@@ -3290,7 +3212,7 @@
       ],
       "posted_at": "2026-11-27T09:30:20",
       "first_seen_at": "2026-11-27T20:32:11.505798",
-      "last_seen_at": "2026-12-22T19:09:19.540859"
+      "last_seen_at": "2026-12-23T19:11:22.504095"
     },
     {
       "id": 1173476,
@@ -3339,59 +3261,7 @@
       ],
       "posted_at": "2026-11-25T11:23:16",
       "first_seen_at": "2026-11-25T23:12:38.088777",
-      "last_seen_at": "2026-12-22T22:36:26.033548"
-    },
-    {
-      "id": 1169192,
-      "title": "Customer Support Intern",
-      "company": "太极图形",
-      "brand": "太极图形",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://o9ixctz0o7.jobs.feishu.cn/Meshycampus/position/7711546439486966025/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "客服/运营",
-      "subcategory": "客服",
-      "category_l3": "网络客服",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文读写能力"
-      ],
-      "posted_at": "2026-11-24T01:44:51.510000",
-      "first_seen_at": "2026-11-24T21:34:38.323724",
-      "last_seen_at": "2026-12-22T19:29:32.277216"
+      "last_seen_at": "2026-12-23T22:37:02.441467"
     }
   ]
 }
