@@ -1,8 +1,8 @@
 # 2027 运营客服实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的运营客服方向的实习岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届实习，共 **54** 个，每天自动更新。
+最近 30 天企业官网新发布的运营客服方向的实习岗位（含新媒体运营、电商运营、直播运营、客服等岗位），兼顾 2026 届春招补录与 2027 届实习，共 **56** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>54</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_internship">锦鲤求职 · 运营客服实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>56</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_internship">锦鲤求职 · 运营客服实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/operations.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_operations_internship">
@@ -30,28 +30,30 @@
 
 ## 目录
 
-- [运营](#运营)（36）
-- [客服](#客服)（18）
+- [运营](#运营)（40）
+- [客服](#客服)（16）
 
 ## 运营
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **字节跳动** | **[国际电商商品运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1227536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-28 | — |
+| **美团** | **[履约治理运营（卡塔尔）](https://jinliqiuzhi.com/jobs/1228486.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | — | 2026-12-28 | — |
+| **字节跳动** | **[东南亚跨境大促活动实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1227541.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-28 | — |
+| **正浩创新** | **[【日常实习】中国战区电商实习生（京东）](https://jinliqiuzhi.com/jobs/1227718.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-28 | — |
+| **上海礼遇佳楠科技** | **[跨境电商（实习）](https://jinliqiuzhi.com/jobs/1228622.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-26 | — |
 | **字节跳动** | **[国际电商商城&商品运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1225603.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-25 | — |
 | ↳ | **[菲律宾电商策略运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1225613.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-25 | — |
 | ↳ | **[经营策略实习生 - 抖音电商运营](https://jinliqiuzhi.com/jobs/1223824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-24 | — |
 | **滴滴** | **[日常实习-产品与用户运营实习生-国际事业群IBG【MJ021102】](https://jinliqiuzhi.com/jobs/1222781.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-23 | — |
 | **懂车帝** | **[小红书运营实习生](https://jinliqiuzhi.com/jobs/1219695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 重庆 | 2026-12-22 | — |
-| **字节跳动** | **[行业运营实习生（护肤） - 抖音电商运营](https://jinliqiuzhi.com/jobs/1219827.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-22 | — |
 | **小红书** | **[REDclub品牌运营实习生](https://jinliqiuzhi.com/jobs/1220056.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-22 | — |
 | **Amer Sports** | **[EC-BP Intern](https://jinliqiuzhi.com/jobs/1219202.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-21 | — |
-| **字节跳动** | **[印尼达人策略运营实习生 - TikTok Shop](https://jinliqiuzhi.com/jobs/1217449.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-21 | — |
 | **快手** | **[健康行业电商运营实习生-【电商】](https://jinliqiuzhi.com/jobs/1218520.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 杭州 | 2026-12-21 | — |
 | **深圳市玖治科技** | **[运营实习生](https://jinliqiuzhi.com/jobs/1213052.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-17 | — |
 | **喜茶** | **[外卖增长实习生](https://jinliqiuzhi.com/jobs/1212831.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 厦门 | 2026-12-16 | — |
 | **正浩创新** | **[【日常实习】天猫运营实习生](https://jinliqiuzhi.com/jobs/1211497.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-16 | — |
 | **中信出版** | **[电商运营实习生（动漫）](https://jinliqiuzhi.com/jobs/1208572.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-15 | — |
-| **快手** | **[达转商变现业务实习生-【主站】](https://jinliqiuzhi.com/jobs/1210109.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-15 | — |
 | **XREAL** | **[实习生-独立站运营/数据分析（深圳）](https://jinliqiuzhi.com/jobs/1225859.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-15 | — |
 | **斯凯奇** | **[实习生(J18474)](https://jinliqiuzhi.com/jobs/1203255.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 广州 | 2026-12-10 | — |
 | **希音** | **[亚马逊运营实习生](https://jinliqiuzhi.com/jobs/1202716.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | — | 2026-12-10 | — |
@@ -62,12 +64,14 @@
 | **网易** | **[抖音运营实习生](https://jinliqiuzhi.com/jobs/1200327.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 杭州 | 2026-12-09 | — |
 | **滴滴** | **[日常实习-产品与用户运营实习生-国际事业群【MJ020997】](https://jinliqiuzhi.com/jobs/1198413.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-08 | — |
 | **泡泡玛特** | **[线下渠道运营实习生](https://jinliqiuzhi.com/jobs/1198355.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-07 | — |
-| **快手** | **[行业运营实习生（美妆方向）-【电商】](https://jinliqiuzhi.com/jobs/1196124.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 广州 | 2026-12-07 | — |
 | **百度** | **[产品实习生（J107820）](https://jinliqiuzhi.com/jobs/1195445.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-07 | — |
 | **中国平安** | **[股友圈内容与社区运营实习生](https://jinliqiuzhi.com/jobs/1193053.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 深圳 | 2026-12-04 | — |
 | **滴滴** | **[日常实习-策略运营实习生-国际事业群IBG【MJ020972】](https://jinliqiuzhi.com/jobs/1193089.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-04 | — |
 | **泡泡玛特** | **[官网运营实习生](https://jinliqiuzhi.com/jobs/1190848.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-03 | — |
-| ↳ | **[跨境电商运营实习生](https://jinliqiuzhi.com/jobs/1190868.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-02 | — |
+| **快手** | **[电商健康行业中台产运实习生](https://jinliqiuzhi.com/jobs/1190273.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-03 | — |
+| ↳ | **[健康行业电商运营实习生-【电商】](https://jinliqiuzhi.com/jobs/1190277.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-03 | — |
+| **泡泡玛特** | **[跨境电商运营实习生](https://jinliqiuzhi.com/jobs/1190868.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 上海 | 2026-12-02 | — |
+| **快手** | **[公会运营实习生（直播）-【主站】](https://jinliqiuzhi.com/jobs/1190315.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 成都 | 2026-12-02 | — |
 | **好未来集团** | **[AI直播运营实习生](https://jinliqiuzhi.com/jobs/1189706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-02 | — |
 | **滴滴** | **[日常实习-产品与用户运营实习生-安全与政府事务条线【MJ020931】](https://jinliqiuzhi.com/jobs/1189574.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-01 | — |
 | **点点互动** | **[游戏内容运营实习生(J14080)](https://jinliqiuzhi.com/jobs/1183560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E8%BF%90%E8%90%A5)** | 北京 | 2026-12-01 | — |
@@ -82,10 +86,8 @@
 | **路威酩轩** | **[【RIMOWA乘风项目】 售后中心实习生](https://jinliqiuzhi.com/jobs/1222671.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 上海 | 2026-12-23 | — |
 | **梅赛德斯-奔驰** | **[Intern_Customer Fdbk Rpt&AI App/客户反馈报告&AI应用实习生](https://jinliqiuzhi.com/jobs/1217179.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 北京 | 2026-12-21 | — |
 | **特斯拉** | **[交付体验专员实习生-连云港](https://jinliqiuzhi.com/jobs/1210031.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 连云港 | 2026-12-15 | — |
-| **快手** | **[用户反馈运营实习生-【回森】](https://jinliqiuzhi.com/jobs/1207261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 北京 | 2026-12-14 | — |
 | **中国东方航空股份有限公司山东分公司** | **[2026年度东航股份山东分公司实习生（见习）招聘](https://jinliqiuzhi.com/jobs/1208847.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | — | 2026-12-14 | — |
 | **超聚变** | **[用户支持工程师](https://jinliqiuzhi.com/jobs/1205084.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | — | 2026-12-11 | — |
-| **汽车之家** | **[产品运营实习生（代查）](https://jinliqiuzhi.com/jobs/1204688.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 北京 | 2026-12-11 | — |
 | **厦门新东方学校** | **[【27寒假】行政客服实习生(J68621)](https://jinliqiuzhi.com/jobs/1202576.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 厦门 | 2026-12-10 | — |
 | **北森** | **[2028实习-HR系统运维实习生（苏州）(J14963)](https://jinliqiuzhi.com/jobs/1200541.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 苏州 | 2026-12-08 | — |
 | **锐明技术** | **[客服实习生](https://jinliqiuzhi.com/jobs/1194711.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_operations_internship&utm_content=%E5%AE%A2%E6%9C%8D)** | 深圳 | 2026-12-07 | — |
